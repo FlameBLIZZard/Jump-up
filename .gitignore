@@ -18,3 +18,12 @@ mono_crash.*.json
 # My custom additions -> Aditya
 # I Will release all these after I complete the game [*Sense of Mystery*]
 _Game-Docs/ 
+
+# Secrets and local config (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+.dev.vars
